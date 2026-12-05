@@ -4,12 +4,12 @@
 <head>
     <meta charset="utf-8">
     <link rel="icon" href="/img/waveD.png" type="image/x-icon" />
-    <title>NextWave Technologies</title>
+    <title>Contact Us | NextWave Technologies</title>
     <!-- add icon link -->
     
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta content="" name="keywords">
-    <meta content="" name="description">
+    <meta content="Call (810) 302-1799 or send a message to NextWave Technologies for IT help in Michigan." name="description">
 
     <!-- Google Web Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -96,7 +96,7 @@
                 <a href="index.html" class="navbar-brand p-0">
                     <h1 class="text-primary"><img src="img/smWaveD.png" alt="Logo">NextWave Technologies</h1>
                 </a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                <button class="navbar-toggler" type="button" aria-label="Open menu" aria-controls="navbarCollapse" aria-expanded="false" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
                     <span class="fa fa-bars"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -157,7 +157,7 @@
                                     <div class="row g-4">
                                         <div class="col-12">
                                             <div class="form-floating">
-                                                <input type="text" class="form-control border-0" id="name" name="name" placeholder="Your Name" required>
+                                                <input type="text" class="form-control border-0" id="name" name="name" autocomplete="name" placeholder="Your Name" required>
                                                 <label for="name">Your Name *</label>
                                             </div>
                                         </div>
@@ -173,13 +173,13 @@
                                         </div>
                                         <div class="col-lg-12 col-xl-6">
                                             <div class="form-floating">
-                                                <input type="tel" class="form-control border-0" id="phone" name="phone" placeholder="Phone" required>
+                                                <input type="tel" class="form-control border-0" id="phone" name="phone" autocomplete="tel" placeholder="Phone" required>
                                                 <label for="phone">Phone *</label>
                                             </div>
                                         </div>
                                         <div class="col-12">
                                             <div class="form-floating">
-                                                <input type="email" class="form-control border-0" id="email" name="email" placeholder="Your Email" required>
+                                                <input type="email" class="form-control border-0" id="email" name="email" autocomplete="email" placeholder="Your Email" required>
                                                 <label for="email">Email *</label>
                                             </div>
                                         </div>
@@ -225,7 +225,7 @@
                         <div class="footer-item">
                             <a href="index.html" class="p-0">
                                 <h4 class="text-white"><i class="fas fa-wave me-3"></i>NextWave Technologies</h4>
-                                <!-- <img src="img/logo.png" alt="Logo"> -->
+                                <!-- <img loading="lazy" decoding="async" src="img/logo.png" alt="Logo"> -->
                             </a>
                             <p class="mb-4">The Next Wave of IT</p>
                             <div class="d-flex">
@@ -273,7 +273,6 @@
                                 <a class="btn btn-primary btn-sm-square rounded-circle me-3" href="https://www.facebook.com/share/1DyTcXY5uk/?mibextid=LQQJ4d" target="_blank"><i class="fab fa-facebook-f text-white"></i></a>
                                 <a class="btn btn-primary btn-sm-square rounded-circle me-3" href="https://x.com/thenextwaveit" target="_blank"><i class="fab fa-twitter text-white"></i></a>
                                 <a class="btn btn-primary btn-sm-square rounded-circle me-3" href="https://www.instagram.com/thenextwaveit/" target="_blank"><i class="fab fa-instagram text-white"></i></a>
-                                <a class="btn btn-primary btn-sm-square rounded-circle me-0" href="#" target="_blank"><i class="fab fa-linkedin-in text-white"></i></a>
                             </div>
                         </div>
                     </div>
@@ -358,6 +357,12 @@
                 });
             });
         </script>
+    <!-- Mobile call / quote bar -->
+        <nav class="mobile-cta" aria-label="Quick contact">
+            <a href="tel:+18103021799"><i class="fas fa-phone-alt" aria-hidden="true"></i> Call</a>
+            <a class="primary" href="contact.html"><i class="fas fa-envelope" aria-hidden="true"></i> Get a Quote</a>
+        </nav>
+
     </body>
 
 </html>
