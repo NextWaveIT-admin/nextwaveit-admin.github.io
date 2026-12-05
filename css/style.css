@@ -1028,3 +1028,8 @@ ul.checkmark-list li::before {
 }
 /* Services page has no "Learn More" buttons, so show its full text */
 .service .service-item.d-flex p { display: block; -webkit-line-clamp: unset; overflow: visible; }
+
+/*** Team photo: original tall oval, moved down inside the card ***/
+.team .team-item { padding-top: 25px; }
+.team .team-item .team-img { height: auto; margin: 0; transform: none; }
+.team .team-item .team-img img { height: auto; }
